@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://unpkg.com/scrollreveal"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<title>My Portfolio</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.profile-pic {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  margin-left: 15px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: 1.6;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  background: transparent;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: #2946da;
+  padding: 15px 50px;
+}
+
+nav h2 {
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00adb5;
+}
+
+
+#home {
+  height: 100vh;
+  background: linear-gradient(to right, #041021, #06118b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+#home h1 {
+  font-size: 3rem;
+}
+
+#home span {
+  color: #00adb5;
+}
+
+section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+#about {
+  background: #080e4d;
+}
+
+#projects {
+  background: #9ca5bd;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: #0d2394;
+  color: #ebf0f3;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: #00adb5;
+}
+
+
+#contact {
+  background: #032558;
+}
+
+form {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #091861;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 10px 20px;
+  border: none;
+  background: #073e90;
+  color: rgb(10, 10, 100);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #00adb5;
+}
+
+
+footer {
+  background: #173fab;
+  color: white;
+  padding: 20px;
+}
+
+
+@media(max-width: 768px){
+  nav {
+    padding: 15px 20px;
+  }
+  nav ul {
+    display: none;
+  }
+}
+
+.certificate-card {
+  transition: 0.4s;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.certificate-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00adb5;
+}
+
+.certificate-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+</style>
+</head>
+
+<body>
+<nav id="navbar">
+  <h1 style="text-align: center; color: white;"> Satyam Portfolio</h1>
+  
+
+  
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<section id="home">
+  <div>
+    <img src="sat1.jpeg" alt="Satyam" class="profile-pic">
+    <h1>Hello, I'm <span>Satyam Upadhyay</span></h1>
+    <pre>PCB DESIGNER  |   WEB DESIGNER   |   PHOTOGRAPHER</pre>
+  </div>
+</section>
+
+
+<section id="about">
+  <h2 style="color: rgb(241, 241, 241);">About Me</h2>
+  <p style="color: rgb(231, 231, 231);">
+    I am an Electronics and communication student and currently a web developer who builds modern and responsive websites
+    using HTML, CSS, and JavaScript.
+  </p>
+
+
+  <div class="dropdown">
+  <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+    KNOW  MORE THROUGH LINKS
+  </a>
+
+  <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+    <li><a class="dropdown-item" href="https://www.linkedin.com/in/satyam-upadhyay-a6b1b132a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">linkdin</a></li>
+    <li><a class="dropdown-item" href=" https://github.com/Satyam-1285">Github</a></li>
+    <li><a class="dropdown-item" href="https://www.instagram.com/sa.tyam1434?igsh=YzN4djdvYnU2djR6">instagram</a></li>
+  </ul>
+</div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <h3>Smart shopping trolley</h3>
+      <p>It is a RFID based IoT project which integrate multiple devices and it reduce the billing timing and make payment faster and efficient for the coustomer as well as the shopper</p>
+    </div>
+    <div class="project-card">
+      <h3>Smart sensor based rain alert system</h3>
+      <p>It is a device used to give all the info about the weather and when it is raining it provide an alert in your device .</p>
+    </div>
+    <div class="project-card">
+      <h3>Smart moisture detector</h3>
+      <p>Its one of the useful device which is used to detect the moisture of the soil and after calculating several terms its give an output wheather the soil is suitable for the farmaing or not. </p>
+    </div>
+  </div>
+</section>
+
+
+<hr>
+
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Sh1.jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h1 style="color: rgb(255, 255, 255);">Smart shopping trolley</h1>
+        <p style="color: #f0f2f5; font-weight: bolder; font-size: larger;">Smart shopping trolleys are advanced, IoT-enabled retail carts designed to enhance the customer experience by automating checkout and reducing wait times. They utilize technologies like RFID, barcode scanners, and weight sensors to instantly identify products, update totals on an onboard LCD screen, and process payments directly, often achieving up to 98% item detection accuracy. </p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="sh2.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h1 style="color: rgb(0, 0, 0);">Smart sensor based rain alert system</h1>
+        <p style="color: #00193a; font-weight: bolder; font-size: larger;">A smart sensor-based rain alert system detects precipitation in real-time using resistive or optical sensors connected to a microcontroller (e.g., Arduino, ESP32). Upon detecting water droplets, the system triggers alerts via buzzers, LEDs, or IoT-enabled cloud notifications (SMS/apps). These systems enable proactive actions in smart homes, agriculture, and outdoor safety</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="sh3.jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h1 style="color: rgb(255, 255, 255);">Smart moisture detector</h1>
+        <p style="color: #f1f1f2; font-weight: bolder; font-size: larger;">A smart moisture detector project typically utilizes soil moisture sensors integrated with a microcontroller (like Arduino or ESP8266/ESP32) to automate, monitor, and report water levels in soil. These projects are common for DIY gardening, smart irrigation, and agricultural monitoring. </p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<section id="certificates" style="background:#0a1b6b; color:white;">
+  <h2>My Certificates</h2>
+
+  <div class="container mt-4">
+    <div class="row g-4">
+
+    
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c1.jpg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Internet Of Things</h5>
+            <p class="card-text">Certified in Introduction to IOT</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert1Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c2.jpeg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Modern AI</h5>
+            <p class="card-text">Introduction to Modern AI by cisco</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert2Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+
+
+    
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c3.jpeg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Modern AI</h5>
+            <p class="card-text">Introduction to Modern AI by cisco</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert3Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+
+    
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c4.jpeg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Modern AI</h5>
+            <p class="card-text">Introduction to Modern AI by cisco</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert4Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+
+      
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c5.jpeg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Modern AI</h5>
+            <p class="card-text">Introduction to Modern AI by cisco</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert5Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+
+    
+      <div class="col-md-4">
+        <div class="card certificate-card">
+          <img src="c6.jpeg" class="card-img-top" alt="Certificate">
+          <div class="card-body">
+            <h5 class="card-title">Modern AI</h5>
+            <p class="card-text">Introduction to Modern AI by cisco</p>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#cert6Modal">View</button>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:#06118b; color:white;">
+  <h2>My Skills</h2>
+
+  <div class="container mt-4">
+    <div class="mb-3">
+      <label>HTML</label>
+      <div class="progress">
+        <div class="progress-bar bg-info" style="width: 90%;">90%</div>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label>CSS</label>
+      <div class="progress">
+        <div class="progress-bar bg-success" style="width: 85%;">85%</div>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label>JavaScript</label>
+      <div class="progress">
+        <div class="progress-bar bg-warning" style="width: 75%;">75%</div>
+      </div>
+    </div>
+
+
+
+    <div class="mb-3">
+      <label>PYTHON</label>
+      <div class="progress">
+        <div class="progress-bar bg-warning" style="width: 75%;">75%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form action="https://formsubmit.co/usatyam607@gmail.com" method="POST">
+>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+<footer>
+  <p>© 2026 Satyam Upadhyay| All Rights Reserved</p>
+</footer>
+
+<script>
+window.addEventListener("scroll", function() {
+  const navbar = document.getElementById("navbar");
+  navbar.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+
+</script>
+
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
+
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+  counter.innerText = '0';
+
+  const updateCounter = () => {
+    const target = +counter.getAttribute('data-target');
+    const count = +counter.innerText;
+
+    const increment = target / 100;
+
+    if (count < target) {
+      counter.innerText = Math.ceil(count + increment);
+      setTimeout(updateCounter, 20);
+    } else {
+      counter.innerText = target;
+    }
+  };
+
+  updateCounter();
+});
+ScrollReveal().reveal('section', {
+  delay: 200,
+  distance: '50px',
+  origin: 'bottom',
+  duration: 1000
+});
+</script>
+
+</html>
